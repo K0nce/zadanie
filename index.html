@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>jQuery selektory – przykład</title>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        .powieksz {
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="nag1">Nagłówek 1</h1>
+    <h2 class="powieksz">Nagłówek 2</h2>
+
+    <p>Akapit pierwszy</p>
+    <p class="powieksz">Akapit drugi</p>
+    <p>Akapit trzeci</p>
+
+    <ul class="powieksz">
+        <li>Element listy 1</li>
+        <li>Element listy 2</li>
+        <li>Element listy 3</li>
+    </ul>
+
+    <script>
+        // Zmiana koloru wszystkich akapitów
+        $("p").css("color", "blue");
+
+        // Zmiana koloru pierwszego nagłówka po ID
+        $("#nag1").css("color", "red");
+
+        // Powiększenie czcionki elementów z klasą "powieksz"
+        $(".powieksz").css("font-size", "26px");
+    </script>
+
+</body>
+</html>
